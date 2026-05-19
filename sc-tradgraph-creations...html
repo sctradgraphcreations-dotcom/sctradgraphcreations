@@ -1,0 +1,1655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SC Tradgraph Creations | Snap Gain Repeat | Chennai</title>
+<meta name="description" content="SC Tradgraph Creations – Premium Photography, Videography & Trading Education in Chennai.">
+<meta name="keywords" content="Photography Chennai, Videography Services India, Trading Courses India, Technical Analysis Training, Event Photography Chennai">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+  --charcoal: #333533;
+  --eggshell: #F2ECDD;
+  --saffron: #F5CB5C;
+  --gold: #CD9C20;
+  --dark-gold: #A67C00;
+  --night: #0d0d0d;
+  --jet: #1a1a1a;
+  --white: #ffffff;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Playfair Display', serif;
+  --font-sans: 'DM Sans', sans-serif;
+  --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --glow: 0 0 40px rgba(245, 203, 92, 0.15);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; overflow-x: hidden; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--night);
+  color: var(--eggshell);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--jet); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+/* ─── NAVBAR ─── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 0 5%;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 76px;
+  background: rgba(13,13,13,0.0);
+  backdrop-filter: blur(0px);
+  transition: var(--transition);
+  border-bottom: 1px solid transparent;
+}
+nav.scrolled {
+  background: rgba(13,13,13,0.97);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(205,156,32,0.2);
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 12px;
+  text-decoration: none;
+}
+.nav-logo-badge {
+  width: 46px; height: 46px;
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-serif);
+  font-weight: 700; font-size: 16px;
+  color: var(--night);
+  letter-spacing: 1px;
+  box-shadow: 0 4px 20px rgba(205,156,32,0.4);
+}
+.nav-logo-text { display: flex; flex-direction: column; }
+.nav-logo-name {
+  font-family: var(--font-serif);
+  font-size: 15px; font-weight: 700;
+  color: var(--eggshell);
+  letter-spacing: 1.5px;
+  line-height: 1.1;
+}
+.nav-logo-slogan {
+  font-size: 9px; font-weight: 400;
+  color: var(--gold); letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.nav-links {
+  display: flex; align-items: center; gap: 32px;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 12px; font-weight: 500;
+  color: rgba(242,236,221,0.75);
+  text-decoration: none;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute; bottom: -4px; left: 0; right: 0;
+  height: 1px; background: var(--gold);
+  transform: scaleX(0); transition: transform 0.3s;
+}
+.nav-links a:hover { color: var(--saffron); }
+.nav-links a:hover::after { transform: scaleX(1); }
+.nav-cta {
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  color: var(--night) !important;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-weight: 600 !important;
+  letter-spacing: 1.5px !important;
+  transition: var(--transition) !important;
+  box-shadow: 0 4px 20px rgba(205,156,32,0.3);
+}
+.nav-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(205,156,32,0.5); }
+.nav-cta::after { display: none !important; }
+
+.hamburger {
+  display: none;
+  flex-direction: column; gap: 5px;
+  cursor: pointer; padding: 8px;
+}
+.hamburger span {
+  width: 24px; height: 2px;
+  background: var(--eggshell);
+  border-radius: 2px; transition: var(--transition);
+}
+
+/* ─── HERO ─── */
+#hero {
+  position: relative;
+  width: 100%; height: 100vh;
+  min-height: 700px;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, rgba(13,13,13,0.3) 0%, rgba(13,13,13,0.7) 60%, rgba(13,13,13,1) 100%),
+    url('https://images.pexels.com/photos/1983037/pexels-photo-1983037.jpeg?auto=compress&cs=tinysrgb&w=1920') center/cover no-repeat;
+  transform: scale(1.05);
+  animation: heroZoom 20s ease-in-out infinite alternate;
+}
+@keyframes heroZoom {
+  from { transform: scale(1.05); }
+  to { transform: scale(1.12); }
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(205,156,32,0.04) 0%, transparent 70%);
+}
+.hero-content {
+  position: relative; z-index: 2;
+  text-align: center;
+  max-width: 900px;
+  padding: 0 24px;
+}
+/* hero badge removed */
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(42px, 7vw, 88px);
+  font-weight: 900;
+  line-height: 1.0;
+  color: var(--eggshell);
+  margin-bottom: 8px;
+  animation: fadeInUp 0.8s 0.2s ease both;
+  text-shadow: 0 4px 40px rgba(0,0,0,0.5);
+}
+.hero-title span {
+  background: linear-gradient(135deg, var(--saffron), var(--gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-slogan {
+  font-family: var(--font-serif);
+  font-size: clamp(18px, 3vw, 28px);
+  font-style: italic;
+  color: var(--gold);
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+  animation: fadeInUp 0.8s 0.35s ease both;
+}
+.hero-tagline {
+  font-size: clamp(14px, 1.5vw, 17px);
+  color: rgba(242,236,221,0.75);
+  max-width: 560px; margin: 0 auto 44px;
+  font-weight: 300; line-height: 1.7;
+  animation: fadeInUp 0.8s 0.5s ease both;
+}
+.hero-buttons {
+  display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+  animation: fadeInUp 0.8s 0.65s ease both;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  color: var(--night);
+  padding: 16px 40px; border-radius: 6px;
+  font-weight: 600; font-size: 13px;
+  letter-spacing: 2px; text-transform: uppercase;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: 0 8px 32px rgba(205,156,32,0.35);
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 16px 48px rgba(205,156,32,0.5); }
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(242,236,221,0.4);
+  color: var(--eggshell);
+  padding: 16px 40px; border-radius: 6px;
+  font-weight: 500; font-size: 13px;
+  letter-spacing: 2px; text-transform: uppercase;
+  text-decoration: none;
+  transition: var(--transition);
+  backdrop-filter: blur(10px);
+}
+.btn-outline:hover {
+  border-color: var(--gold); color: var(--saffron);
+  background: rgba(205,156,32,0.08);
+  transform: translateY(-3px);
+}
+.hero-scroll {
+  position: absolute; bottom: 36px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  z-index: 2;
+  animation: fadeIn 1.5s 1s ease both;
+}
+.hero-scroll span {
+  font-size: 9px; letter-spacing: 4px;
+  color: rgba(242,236,221,0.4); text-transform: uppercase;
+}
+.scroll-line {
+  width: 1px; height: 48px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.4; transform: scaleY(1); }
+  50% { opacity: 1; transform: scaleY(1.2); }
+}
+
+/* ─── SECTION BASE ─── */
+section { padding: 100px 5%; }
+.section-label {
+  font-size: 10px; letter-spacing: 5px;
+  color: var(--gold); text-transform: uppercase;
+  margin-bottom: 12px; font-weight: 500;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.5vw, 58px);
+  font-weight: 700; line-height: 1.1;
+  color: var(--eggshell);
+  margin-bottom: 20px;
+}
+.section-title em { font-style: italic; color: var(--saffron); }
+.section-line {
+  width: 60px; height: 2px;
+  background: linear-gradient(to right, var(--gold), transparent);
+  margin-bottom: 48px;
+}
+.section-center { text-align: center; }
+.section-center .section-line { margin: 0 auto 48px; }
+
+/* stats bar removed */
+
+/* ─── ABOUT ─── */
+#about {
+  background: var(--night);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.about-image-wrap {
+  position: relative;
+}
+.about-img {
+  width: 100%; height: 550px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+.about-img-accent {
+  position: absolute;
+  bottom: -20px; right: -20px;
+  width: 60%; height: 60%;
+  border: 2px solid var(--gold);
+  border-radius: 4px;
+  z-index: -1;
+  opacity: 0.4;
+}
+.about-badge-exp {
+  position: absolute;
+  top: -16px; left: -16px;
+  width: 96px; height: 96px;
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  border-radius: 50%;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  box-shadow: 0 8px 40px rgba(205,156,32,0.5);
+}
+.about-badge-exp .num {
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 900;
+  color: var(--night); line-height: 1;
+}
+.about-badge-exp .txt {
+  font-size: 8px; font-weight: 600;
+  color: var(--night); letter-spacing: 1px;
+  text-align: center; text-transform: uppercase;
+}
+.about-text p {
+  color: rgba(242,236,221,0.7);
+  font-size: 16px; line-height: 1.85;
+  margin-bottom: 20px;
+}
+.about-tags {
+  display: flex; flex-wrap: wrap; gap: 10px;
+  margin-top: 32px;
+}
+.about-tag {
+  background: rgba(205,156,32,0.1);
+  border: 1px solid rgba(205,156,32,0.25);
+  color: var(--saffron);
+  padding: 6px 16px; border-radius: 4px;
+  font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+}
+
+/* ─── SERVICES ─── */
+#services {
+  background: linear-gradient(180deg, var(--jet) 0%, var(--night) 100%);
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.service-category {
+  background: rgba(51,53,51,0.4);
+  border: 1px solid rgba(205,156,32,0.15);
+  border-radius: 12px;
+  padding: 44px;
+  transition: var(--transition);
+  position: relative; overflow: hidden;
+}
+.service-category::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(to right, var(--gold), var(--saffron));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.5s ease;
+}
+.service-category:hover { border-color: rgba(205,156,32,0.4); transform: translateY(-4px); }
+.service-category:hover::before { transform: scaleX(1); }
+.service-cat-icon {
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, rgba(205,156,32,0.15), rgba(245,203,92,0.08));
+  border: 1px solid rgba(205,156,32,0.3);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; color: var(--saffron);
+  margin-bottom: 24px;
+}
+.service-cat-title {
+  font-family: var(--font-serif);
+  font-size: 26px; font-weight: 700;
+  color: var(--eggshell);
+  margin-bottom: 24px;
+}
+.service-list { list-style: none; }
+.service-list li {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(205,156,32,0.08);
+  font-size: 14px; color: rgba(242,236,221,0.75);
+  transition: color 0.3s;
+}
+.service-list li:last-child { border-bottom: none; }
+.service-list li:hover { color: var(--saffron); }
+.service-list li::before {
+  content: '';
+  width: 6px; height: 6px;
+  background: var(--gold); border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ─── WHY CHOOSE US ─── */
+#why {
+  background: var(--charcoal);
+  position: relative; overflow: hidden;
+}
+#why::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(205,156,32,0.06) 0%, transparent 60%);
+}
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  position: relative; z-index: 1;
+}
+.why-card {
+  text-align: center; padding: 40px 24px;
+  background: rgba(13,13,13,0.5);
+  border: 1px solid rgba(205,156,32,0.12);
+  border-radius: 12px;
+  transition: var(--transition);
+}
+.why-card:hover {
+  border-color: rgba(205,156,32,0.4);
+  background: rgba(13,13,13,0.8);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4), var(--glow);
+}
+.why-icon {
+  font-size: 36px; color: var(--saffron);
+  margin-bottom: 20px;
+  display: block;
+}
+.why-card h3 {
+  font-family: var(--font-serif);
+  font-size: 20px; font-weight: 600;
+  color: var(--eggshell); margin-bottom: 12px;
+}
+.why-card p {
+  font-size: 13px; color: rgba(242,236,221,0.6);
+  line-height: 1.7;
+}
+
+/* ─── PORTFOLIO ─── */
+#portfolio {
+  background: var(--night);
+}
+.portfolio-filter {
+  display: flex; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+.filter-btn {
+  background: transparent;
+  border: 1px solid rgba(205,156,32,0.25);
+  color: rgba(242,236,221,0.6);
+  padding: 8px 22px; border-radius: 50px;
+  font-size: 11px; letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer; transition: var(--transition);
+  font-family: var(--font-sans);
+}
+.filter-btn:hover, .filter-btn.active {
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  border-color: transparent; color: var(--night);
+  font-weight: 600;
+}
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.portfolio-item {
+  position: relative; overflow: hidden;
+  border-radius: 8px;
+  aspect-ratio: 4/3;
+  cursor: pointer;
+}
+.portfolio-item:nth-child(1), .portfolio-item:nth-child(4) {
+  grid-row: span 1; grid-column: span 1;
+}
+.portfolio-item.wide { grid-column: span 2; }
+.portfolio-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+  display: block;
+}
+.portfolio-item:hover .portfolio-img { transform: scale(1.08); }
+.portfolio-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(13,13,13,0.95) 100%);
+  opacity: 0; transition: opacity 0.4s;
+  display: flex; align-items: flex-end;
+  padding: 28px;
+}
+.portfolio-item:hover .portfolio-overlay { opacity: 1; }
+.portfolio-info h4 {
+  font-family: var(--font-serif);
+  font-size: 18px; color: var(--eggshell); margin-bottom: 4px;
+}
+.portfolio-info span {
+  font-size: 11px; color: var(--saffron);
+  letter-spacing: 2px; text-transform: uppercase;
+}
+.portfolio-exp-note {
+  text-align: center;
+  margin-top: 32px;
+  font-size: 13px;
+  color: rgba(242,236,221,0.45);
+  letter-spacing: 1px;
+}
+.portfolio-exp-note span { color: var(--gold); font-weight: 600; }
+
+/* ─── TRADING ─── */
+#trading {
+  background: linear-gradient(135deg, var(--jet) 0%, #0e1008 100%);
+  position: relative; overflow: hidden;
+}
+#trading::after {
+  content: '';
+  position: absolute;
+  right: -100px; top: 50%;
+  transform: translateY(-50%);
+  width: 500px; height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(205,156,32,0.05) 0%, transparent 70%);
+}
+.trading-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  position: relative; z-index: 1;
+}
+.trading-levels {
+  display: flex; flex-direction: column; gap: 16px;
+}
+.level-card {
+  background: rgba(51,53,51,0.3);
+  border: 1px solid rgba(205,156,32,0.15);
+  border-radius: 10px; padding: 28px;
+  display: flex; align-items: center; gap: 20px;
+  transition: var(--transition);
+}
+.level-card:hover {
+  border-color: rgba(205,156,32,0.4);
+  background: rgba(51,53,51,0.6);
+  transform: translateX(6px);
+}
+.level-num {
+  width: 52px; height: 52px;
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-size: 20px; font-weight: 900;
+  color: var(--night); flex-shrink: 0;
+}
+.level-info h3 {
+  font-family: var(--font-serif);
+  font-size: 18px; color: var(--eggshell); margin-bottom: 4px;
+}
+.level-info p {
+  font-size: 12px; color: rgba(242,236,221,0.55);
+}
+.trading-topics h3 {
+  font-family: var(--font-serif);
+  font-size: 26px; color: var(--eggshell);
+  margin-bottom: 24px;
+}
+.topic-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px; margin-bottom: 36px;
+}
+.topic-item {
+  background: rgba(205,156,32,0.06);
+  border: 1px solid rgba(205,156,32,0.15);
+  border-radius: 8px; padding: 16px;
+  font-size: 13px; color: rgba(242,236,221,0.8);
+  display: flex; align-items: center; gap: 10px;
+  transition: var(--transition);
+}
+.topic-item:hover { border-color: rgba(205,156,32,0.4); color: var(--saffron); }
+.topic-item i { color: var(--gold); font-size: 14px; }
+.benefits-list { list-style: none; margin-bottom: 36px; }
+.benefits-list li {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 0;
+  font-size: 14px; color: rgba(242,236,221,0.75);
+  border-bottom: 1px solid rgba(205,156,32,0.08);
+}
+.benefits-list li:last-child { border-bottom: none; }
+.benefits-list li i { color: var(--saffron); font-size: 14px; }
+
+/* ─── TESTIMONIALS ─── */
+#testimonials {
+  background: var(--night);
+}
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.testi-card {
+  background: rgba(51,53,51,0.35);
+  border: 1px solid rgba(205,156,32,0.12);
+  border-radius: 12px; padding: 36px;
+  transition: var(--transition);
+  position: relative;
+}
+.testi-card::before {
+  content: '"';
+  position: absolute; top: 20px; right: 28px;
+  font-family: var(--font-display);
+  font-size: 80px; line-height: 1;
+  color: rgba(205,156,32,0.1);
+  font-style: italic;
+}
+.testi-card:hover {
+  border-color: rgba(205,156,32,0.35);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+.testi-stars { color: var(--saffron); font-size: 13px; margin-bottom: 16px; }
+.testi-text {
+  font-size: 14px; line-height: 1.8;
+  color: rgba(242,236,221,0.75);
+  margin-bottom: 24px;
+  font-style: italic;
+}
+.testi-author {
+  display: flex; align-items: center; gap: 14px;
+}
+.testi-avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 16px; font-weight: 700;
+  color: var(--night);
+}
+.testi-name {
+  font-weight: 600; font-size: 14px;
+  color: var(--eggshell);
+}
+.testi-role {
+  font-size: 11px; color: var(--gold);
+  letter-spacing: 1px;
+}
+
+/* ─── CONTACT ─── */
+#contact {
+  background: linear-gradient(180deg, var(--charcoal), var(--night));
+}
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  align-items: start;
+}
+.contact-info { display: flex; flex-direction: column; gap: 28px; }
+.contact-item {
+  display: flex; align-items: flex-start; gap: 18px;
+  padding: 24px;
+  background: rgba(13,13,13,0.4);
+  border: 1px solid rgba(205,156,32,0.12);
+  border-radius: 10px;
+  transition: var(--transition);
+}
+.contact-item:hover { border-color: rgba(205,156,32,0.3); }
+.contact-icon {
+  width: 44px; height: 44px;
+  background: linear-gradient(135deg, rgba(205,156,32,0.15), rgba(245,203,92,0.08));
+  border: 1px solid rgba(205,156,32,0.25);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--saffron); font-size: 16px; flex-shrink: 0;
+}
+.contact-item h4 {
+  font-size: 11px; letter-spacing: 2px;
+  color: var(--gold); text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.contact-item p, .contact-item a {
+  font-size: 14px; color: rgba(242,236,221,0.8);
+  text-decoration: none;
+  line-height: 1.6;
+}
+.contact-item a:hover { color: var(--saffron); }
+.contact-form {
+  background: rgba(26,26,26,0.8);
+  border: 1px solid rgba(205,156,32,0.15);
+  border-radius: 16px; padding: 48px;
+}
+.form-title {
+  font-family: var(--font-serif);
+  font-size: 28px; color: var(--eggshell);
+  margin-bottom: 32px;
+}
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { margin-bottom: 18px; }
+.form-group label {
+  display: block; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 8px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(205,156,32,0.2);
+  border-radius: 8px;
+  padding: 14px 18px;
+  color: var(--eggshell);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  outline: none;
+  transition: var(--transition);
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+  background: rgba(205,156,32,0.05);
+  box-shadow: 0 0 0 3px rgba(205,156,32,0.1);
+}
+.form-group select option { background: var(--jet); }
+.form-group textarea { resize: vertical; min-height: 120px; }
+.form-submit {
+  width: 100%;
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  color: var(--night);
+  border: none;
+  padding: 18px;
+  border-radius: 8px;
+  font-size: 13px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase;
+  cursor: pointer; transition: var(--transition);
+  font-family: var(--font-sans);
+  margin-top: 8px;
+}
+.form-submit:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(205,156,32,0.45); }
+
+/* ─── MAP ─── */
+.map-section {
+  background: var(--jet);
+  padding: 0;
+}
+.map-wrap {
+  width: 100%; height: 360px;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(205,156,32,0.15);
+  border-bottom: 1px solid rgba(205,156,32,0.15);
+}
+.map-wrap iframe {
+  width: 100%; height: 100%; border: none;
+  filter: invert(90%) hue-rotate(180deg) saturate(0.6);
+  opacity: 0.85;
+}
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--night);
+  border-top: 1px solid rgba(205,156,32,0.15);
+  padding: 60px 5% 30px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+.footer-brand .footer-logo {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 20px;
+}
+.footer-logo-icon {
+  width: 42px; height: 42px;
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 14px; font-weight: 700; color: var(--night);
+}
+.footer-brand-name {
+  font-family: var(--font-serif);
+  font-size: 16px; font-weight: 700;
+  color: var(--eggshell);
+}
+.footer-brand-slogan {
+  font-size: 9px; letter-spacing: 3px;
+  color: var(--gold); text-transform: uppercase;
+}
+.footer-brand p {
+  font-size: 13px; color: rgba(242,236,221,0.5);
+  line-height: 1.8; margin-bottom: 24px;
+  max-width: 280px;
+}
+.social-links {
+  display: flex; gap: 12px;
+}
+.social-link {
+  width: 38px; height: 38px;
+  background: rgba(205,156,32,0.1);
+  border: 1px solid rgba(205,156,32,0.2);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--saffron); font-size: 14px;
+  text-decoration: none; transition: var(--transition);
+}
+.social-link:hover {
+  background: linear-gradient(135deg, var(--gold), var(--saffron));
+  color: var(--night); border-color: transparent;
+  transform: translateY(-3px);
+}
+.footer-col h4 {
+  font-size: 11px; letter-spacing: 3px;
+  color: var(--gold); text-transform: uppercase;
+  margin-bottom: 20px; font-weight: 600;
+}
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 10px; }
+.footer-links a {
+  font-size: 13px; color: rgba(242,236,221,0.55);
+  text-decoration: none; transition: color 0.3s;
+}
+.footer-links a:hover { color: var(--saffron); }
+.footer-bottom {
+  border-top: 1px solid rgba(205,156,32,0.1);
+  padding-top: 28px;
+  display: flex; align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap; gap: 12px;
+}
+.footer-copy {
+  font-size: 12px; color: rgba(242,236,221,0.35);
+  letter-spacing: 1px;
+}
+.footer-copy span { color: var(--gold); }
+
+/* ─── WHATSAPP FLOAT ─── */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px; right: 30px;
+  z-index: 999;
+  display: flex; flex-direction: column; align-items: flex-end; gap: 12px;
+}
+.whatsapp-btn {
+  width: 60px; height: 60px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; color: white;
+  text-decoration: none;
+  box-shadow: 0 8px 32px rgba(37,211,102,0.4);
+  transition: var(--transition);
+  animation: waPulse 3s ease-in-out infinite;
+}
+.whatsapp-btn:hover { transform: scale(1.1); box-shadow: 0 12px 40px rgba(37,211,102,0.6); }
+@keyframes waPulse {
+  0%, 100% { box-shadow: 0 8px 32px rgba(37,211,102,0.4); }
+  50% { box-shadow: 0 8px 48px rgba(37,211,102,0.7), 0 0 0 8px rgba(37,211,102,0.12); }
+}
+.whatsapp-label {
+  background: rgba(13,13,13,0.95);
+  border: 1px solid rgba(37,211,102,0.3);
+  color: #fff;
+  padding: 6px 14px; border-radius: 6px;
+  font-size: 11px; letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.reveal {
+  opacity: 0; transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.visible {
+  opacity: 1; transform: translateY(0);
+}
+.reveal-left {
+  opacity: 0; transform: translateX(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal-left.visible {
+  opacity: 1; transform: translateX(0);
+}
+.reveal-right {
+  opacity: 0; transform: translateX(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal-right.visible {
+  opacity: 1; transform: translateX(0);
+}
+
+/* ─── MOBILE MENU ─── */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 76px; left: 0; right: 0;
+  background: rgba(13,13,13,0.98);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(205,156,32,0.2);
+  padding: 24px 5%;
+  z-index: 999;
+  flex-direction: column; gap: 20px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-size: 14px; letter-spacing: 2px;
+  color: rgba(242,236,221,0.8);
+  text-decoration: none;
+  text-transform: uppercase;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(205,156,32,0.08);
+  transition: color 0.3s;
+}
+.mobile-menu a:hover { color: var(--saffron); }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 1024px) {
+  .why-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  #about { grid-template-columns: 1fr; gap: 48px; }
+  .about-image-wrap { max-width: 500px; }
+}
+@media (max-width: 768px) {
+  section { padding: 72px 5%; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+
+  .services-grid { grid-template-columns: 1fr; }
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+  .portfolio-item.wide { grid-column: span 1; }
+  .trading-layout { grid-template-columns: 1fr; gap: 48px; }
+  .testi-grid { grid-template-columns: 1fr; }
+  .contact-layout { grid-template-columns: 1fr; gap: 48px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .hero-buttons { flex-direction: column; align-items: center; }
+  .topic-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+
+  .portfolio-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .contact-form { padding: 28px 20px; }
+}
+
+/* ─── GOLD DIVIDER ─── */
+.gold-divider {
+  display: flex; align-items: center; gap: 16px;
+  justify-content: center;
+  margin: 0 auto 56px;
+}
+.gold-divider::before, .gold-divider::after {
+  content: '';
+  flex: 1; max-width: 120px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold));
+}
+.gold-divider::after {
+  background: linear-gradient(to left, transparent, var(--gold));
+}
+.gold-divider i { color: var(--gold); font-size: 10px; }
+</style>
+</head>
+<body>
+
+<!-- ─── NAVBAR ─── -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <div class="nav-logo-badge" style="background:transparent;border:none;box-shadow:none;padding:0;"><img src="data:image/png;base64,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" alt="SC Tradgraph Creations Logo" style="width:46px;height:46px;object-fit:contain;filter:brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(5deg) brightness(0.9);"></div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">SC TRADGRAPH</span>
+      <span class="nav-logo-slogan">Snap Gain Repeat</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#trading">Trading</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#portfolio" onclick="closeMobile()">Portfolio</a>
+  <a href="#trading" onclick="closeMobile()">Trading</a>
+  <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+
+    <h1 class="hero-title">
+      SC <span>Tradgraph</span><br>Creations
+    </h1>
+    <p class="hero-slogan">Snap · Gain · Repeat</p>
+    <p class="hero-tagline">We blend visual storytelling with financial intelligence — creating a world where creativity meets capital.</p>
+    <div class="hero-buttons">
+      <a href="#portfolio" class="btn-primary">
+        <i class="fas fa-images" style="margin-right:8px"></i>View Portfolio
+      </a>
+      <a href="#trading" class="btn-outline">
+        <i class="fas fa-chart-line" style="margin-right:8px"></i>Join Trading Course
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Discover</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ─── STATS BAR ─── -->
+
+
+<!-- ─── ABOUT ─── -->
+<section id="about">
+  <div class="about-image-wrap reveal-left">
+    <img class="about-img"
+      src="https://images.pexels.com/photos/3756042/pexels-photo-3756042.jpeg?auto=compress&cs=tinysrgb&w=800"
+      alt="Professional photographer at work" loading="lazy">
+    <div class="about-img-accent"></div>
+    <div class="about-badge-exp">
+      <span class="num">4</span>
+      <span class="txt">Years<br>Expert</span>
+    </div>
+  </div>
+  <div class="about-text reveal-right">
+    <div class="section-label">Our Story</div>
+    <h2 class="section-title">Where Vision Meets <em>Value</em></h2>
+    <div class="section-line"></div>
+    <p>SC Tradgraph Creations is a premium creative and financial education brand based in Chennai. Over 4 focused years, we've built a reputation for excellence across two powerful domains.</p>
+    <p>We specialize in high-end photography, videography, and professional editing that tells compelling visual stories — while empowering individuals through structured trading education, technical analysis, and real market mentorship.</p>
+    <p>Our dual expertise is our edge: we understand both the art of perception and the science of profit. Whether you need your brand captured beautifully or your portfolio built intelligently — we deliver with precision and passion.</p>
+    <div class="about-tags">
+      <span class="about-tag">Photography</span>
+      <span class="about-tag">Videography</span>
+      <span class="about-tag">Trading Education</span>
+      <span class="about-tag">Market Analysis</span>
+      <span class="about-tag">Event Planning</span>
+      <span class="about-tag">Color Grading</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SERVICES ─── -->
+<section id="services">
+  <div class="section-center">
+    <div class="section-label">What We Offer</div>
+    <h2 class="section-title">Premium <em>Services</em></h2>
+    <div class="gold-divider"><i class="fas fa-gem"></i></div>
+  </div>
+  <div class="services-grid">
+    <div class="service-category reveal">
+      <div class="service-cat-icon">
+        <i class="fas fa-camera"></i>
+      </div>
+      <div class="service-cat-title">Creative Services</div>
+      <ul class="service-list">
+        <li>Photography (Wildlife, Events, Real Estate, Portraits, Travel, Aerial)</li>
+        <li>Professional Videography</li>
+        <li>Video Editing & Post-Production</li>
+        <li>Color Grading & Color Science</li>
+        <li>Premium Photo Frame Sales</li>
+        <li>Event Planning & Execution</li>
+      </ul>
+    </div>
+    <div class="service-category reveal" style="transition-delay:0.15s">
+      <div class="service-cat-icon">
+        <i class="fas fa-chart-candlestick"></i>
+      </div>
+      <div class="service-cat-title">Trading & Finance</div>
+      <ul class="service-list">
+        <li>Trading Courses (Beginner to Advanced)</li>
+        <li>Technical Analysis Mastery</li>
+        <li>Fundamental Analysis Training</li>
+        <li>Risk Management & Psychology</li>
+        <li>1-on-1 Trade Consulting</li>
+        <li>Live Market Analysis Sessions</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY CHOOSE US ─── -->
+<section id="why">
+  <div class="section-center">
+    <div class="section-label">Our Edge</div>
+    <h2 class="section-title">Why Choose <em>Us</em></h2>
+    <div class="gold-divider"><i class="fas fa-crown"></i></div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal">
+      <i class="fas fa-layer-group why-icon"></i>
+      <h3>Dual Expertise</h3>
+      <p>Unique combination of creative mastery and financial intelligence under one premium brand — rare, powerful, effective.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:0.1s">
+      <i class="fas fa-gem why-icon"></i>
+      <h3>Premium Quality</h3>
+      <p>Every frame, every trade setup, every edit — crafted to luxury standards. We don't settle for ordinary output.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:0.2s">
+      <i class="fas fa-chart-line why-icon"></i>
+      <h3>Real Market Knowledge</h3>
+      <p>Our trading education is built on real strategies and live market experience — not textbook theory.</p>
+    </div>
+    <div class="why-card reveal" style="transition-delay:0.3s">
+      <i class="fas fa-user-tie why-icon"></i>
+      <h3>Personalized Service</h3>
+      <p>You're not a number here. Every client and student receives dedicated, tailored attention from day one.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PORTFOLIO ─── -->
+<section id="portfolio">
+  <div class="section-center">
+    <div class="section-label">4 Years of Work</div>
+    <h2 class="section-title">Our <em>Portfolio</em></h2>
+    <div class="gold-divider"><i class="fas fa-images"></i></div>
+  </div>
+  <div class="portfolio-filter">
+    <button class="filter-btn active" onclick="filterPortfolio(this,'all')">All</button>
+    <button class="filter-btn" onclick="filterPortfolio(this,'events')">Events</button>
+    <button class="filter-btn" onclick="filterPortfolio(this,'realestate')">Real Estate</button>
+    <button class="filter-btn" onclick="filterPortfolio(this,'portraits')">Portraits</button>
+    <button class="filter-btn" onclick="filterPortfolio(this,'travel')">Travel</button>
+    <button class="filter-btn" onclick="filterPortfolio(this,'cinematic')">Cinematic</button>
+  </div>
+  <div class="portfolio-grid" id="portfolioGrid">
+    <div class="portfolio-item wide" data-cat="events">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg?auto=compress&cs=tinysrgb&w=900"
+        alt="Event Photography" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Grand Corporate Event</h4>
+          <span>Events · Chennai</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="portraits">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/3586798/pexels-photo-3586798.jpeg?auto=compress&cs=tinysrgb&w=600"
+        alt="Portrait Photography" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Premium Portrait</h4>
+          <span>Portraits · Studio</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="realestate">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=600"
+        alt="Real Estate Photography" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Luxury Property Shoot</h4>
+          <span>Real Estate · Chennai</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="travel">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/2325446/pexels-photo-2325446.jpeg?auto=compress&cs=tinysrgb&w=600"
+        alt="Travel Photography" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Scenic Travel Series</h4>
+          <span>Travel · South India</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="cinematic">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/1402790/pexels-photo-1402790.jpeg?auto=compress&cs=tinysrgb&w=600"
+        alt="Cinematic Videography" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Cinematic Brand Film</h4>
+          <span>Video · Cinematic</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="events">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg?auto=compress&cs=tinysrgb&w=600"
+        alt="Wedding Event" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Wedding Celebration</h4>
+          <span>Events · Wedding</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item wide" data-cat="travel">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/3225517/pexels-photo-3225517.jpeg?auto=compress&cs=tinysrgb&w=900"
+        alt="Wildlife Photography" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Wildlife Documentary Series</h4>
+          <span>Wildlife · Tamil Nadu</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="portraits">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg?auto=compress&cs=tinysrgb&w=600"
+        alt="Fashion Portrait" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Fashion Editorial</h4>
+          <span>Portraits · Fashion</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="realestate">
+      <img class="portfolio-img"
+        src="https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&cs=tinysrgb&w=600"
+        alt="Architecture Photography" loading="lazy">
+      <div class="portfolio-overlay">
+        <div class="portfolio-info">
+          <h4>Architectural Excellence</h4>
+          <span>Real Estate · Architecture</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="portfolio-exp-note">Showcasing our <span>4 Years</span> of premium visual work · All images are free to use</p>
+</section>
+
+<!-- ─── TRADING ─── -->
+<section id="trading">
+  <div class="section-center" style="margin-bottom:60px">
+    <div class="section-label">Financial Education</div>
+    <h2 class="section-title">Master the <em>Markets</em></h2>
+    <div class="gold-divider"><i class="fas fa-chart-candlestick"></i></div>
+  </div>
+  <div class="trading-layout">
+    <div>
+      <p class="section-label" style="margin-bottom:24px">Course Levels</p>
+      <div class="trading-levels">
+        <div class="level-card reveal">
+          <div class="level-num">01</div>
+          <div class="level-info">
+            <h3>Foundation</h3>
+            <p>Market basics, trading terminology, mindset setup</p>
+          </div>
+        </div>
+        <div class="level-card reveal" style="transition-delay:0.1s">
+          <div class="level-num">02</div>
+          <div class="level-info">
+            <h3>Intermediate</h3>
+            <p>Chart patterns, indicators, entry &amp; exit strategies</p>
+          </div>
+        </div>
+        <div class="level-card reveal" style="transition-delay:0.2s">
+          <div class="level-num">03</div>
+          <div class="level-info">
+            <h3>Advanced</h3>
+            <p>Institutional concepts, live trade setups, portfolio building</p>
+          </div>
+        </div>
+        <div class="level-card reveal" style="transition-delay:0.3s">
+          <div class="level-num">04</div>
+          <div class="level-info">
+            <h3>Mentorship</h3>
+            <p>1-on-1 coaching, live market sessions, trade consulting</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <h3 class="trading-topics" style="font-family:var(--font-serif);font-size:26px;color:var(--eggshell);margin-bottom:24px">Key Learning Areas</h3>
+      <div class="topic-grid">
+        <div class="topic-item"><i class="fas fa-chart-bar"></i>Technical Analysis</div>
+        <div class="topic-item"><i class="fas fa-newspaper"></i>Fundamental Analysis</div>
+        <div class="topic-item"><i class="fas fa-shield-halved"></i>Risk Management</div>
+        <div class="topic-item"><i class="fas fa-brain"></i>Trading Psychology</div>
+        <div class="topic-item"><i class="fas fa-magnifying-glass-chart"></i>Market Structure</div>
+        <div class="topic-item"><i class="fas fa-money-bill-trend-up"></i>Options &amp; Futures</div>
+      </div>
+      <h3 style="font-family:var(--font-serif);font-size:22px;color:var(--eggshell);margin-bottom:16px">Why Train With Us?</h3>
+      <ul class="benefits-list">
+        <li><i class="fas fa-check-circle"></i>Real strategies from active market experience</li>
+        <li><i class="fas fa-check-circle"></i>Practical examples using live market data</li>
+        <li><i class="fas fa-check-circle"></i>Personal mentorship & accountability</li>
+        <li><i class="fas fa-check-circle"></i>Risk-first, psychology-driven approach</li>
+        <li><i class="fas fa-check-circle"></i>Lifetime access to course materials</li>
+      </ul>
+      <a href="#contact" class="btn-primary" style="display:inline-flex;align-items:center;gap:10px">
+        <i class="fas fa-graduation-cap"></i>Enroll Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section id="testimonials">
+  <div class="section-center">
+    <div class="section-label">Client Stories</div>
+    <h2 class="section-title">What They <em>Say</em></h2>
+    <div class="gold-divider"><i class="fas fa-quote-left"></i></div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"SC Tradgraph captured our corporate event flawlessly. Every shot had cinematic quality — the team is incredibly professional and detail-oriented. Highly recommend!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">RP</div>
+        <div>
+          <div class="testi-name">Rajan Prakash</div>
+          <div class="testi-role">Corporate Client · Event Coverage</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal" style="transition-delay:0.15s">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"The trading course completely changed how I view the markets. The lessons on risk management alone were worth every rupee. I'm now consistently profitable."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">AK</div>
+        <div>
+          <div class="testi-name">Ananya Kumar</div>
+          <div class="testi-role">Trading Student · Advanced Batch</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal" style="transition-delay:0.3s">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"My real estate listings sell 40% faster since I started using SC Tradgraph's photography. The images speak luxury and attract serious buyers instantly."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">MS</div>
+        <div>
+          <div class="testi-name">Mohan Selvam</div>
+          <div class="testi-role">Real Estate Developer · Chennai</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"From the mentorship sessions to the live market analysis, everything was top-notch. I went from zero to placing my first successful trade within 3 weeks!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">VN</div>
+        <div>
+          <div class="testi-name">Vignesh N</div>
+          <div class="testi-role">Beginner Trader · Foundation Batch</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal" style="transition-delay:0.15s">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Our wedding photos are pure art. We relive that day every time we look at the album. The team has an eye for emotion, light, and storytelling like no one else."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">PD</div>
+        <div>
+          <div class="testi-name">Priya & Dinesh</div>
+          <div class="testi-role">Wedding Clients · Chennai</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal" style="transition-delay:0.3s">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"The color grading on my brand video was extraordinary. My clients noticed the difference immediately — it elevated our brand perception dramatically."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">SL</div>
+        <div>
+          <div class="testi-name">Suresh Lakshman</div>
+          <div class="testi-role">Brand Owner · Video Editing</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact">
+  <div class="section-center" style="margin-bottom:60px">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Let's <em>Connect</em></h2>
+    <div class="gold-divider"><i class="fas fa-envelope"></i></div>
+  </div>
+  <div class="contact-layout">
+    <div class="contact-info">
+      <div class="contact-item reveal">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <div>
+          <h4>Call / WhatsApp</h4>
+          <a href="tel:+919600141689">+91 96001 41689</a><br>
+          <a href="tel:+918248568514">+91 82485 68514</a>
+        </div>
+      </div>
+      <div class="contact-item reveal" style="transition-delay:0.1s">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <h4>Email Us</h4>
+          <a href="mailto:sctradgraphcreations@gmail.com">sctradgraphcreations@gmail.com</a>
+        </div>
+      </div>
+      <div class="contact-item reveal" style="transition-delay:0.2s">
+        <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+        <div>
+          <h4>Location</h4>
+          <p>Chennai, Tamil Nadu, India</p>
+        </div>
+      </div>
+      <div class="contact-item reveal" style="transition-delay:0.3s">
+        <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+        <div>
+          <h4>Follow Us</h4>
+          <a href="#" style="color:var(--saffron)">@sctradgraph</a>
+        </div>
+      </div>
+      <a href="https://wa.me/919600141689?text=Hi%20SC%20Tradgraph%20Creations%2C%20I%20am%20interested%20in%20your%20services."
+        class="btn-primary reveal"
+        style="display:inline-flex;align-items:center;justify-content:center;gap:10px;transition-delay:0.4s"
+        target="_blank">
+        <i class="fab fa-whatsapp" style="font-size:18px"></i>
+        Chat on WhatsApp
+      </a>
+    </div>
+    <div class="contact-form reveal-right">
+      <h3 class="form-title">Send Us a Message</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Rajan Prakash">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 XXXXX XXXXX">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label>Service Interested In</label>
+        <select>
+          <option value="">Select a service…</option>
+          <option>Photography</option>
+          <option>Videography</option>
+          <option>Video Editing / Color Grading</option>
+          <option>Event Planning</option>
+          <option>Photo Frame Sales</option>
+          <option>Trading Course</option>
+          <option>Trade Consulting</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Your Message</label>
+        <textarea placeholder="Tell us about your project or what you'd like to learn…"></textarea>
+      </div>
+      <button class="form-submit" onclick="submitForm(this)">
+        <i class="fas fa-paper-plane" style="margin-right:8px"></i>Send Message
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── MAP ─── -->
+<div class="map-section">
+  <div class="map-wrap">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d497699.99!2d80.1357!3d13.0475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265ea4f7d3361%3A0x6e61a70b6863d433!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1234567890"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="SC Tradgraph Creations Location - Chennai">
+    </iframe>
+  </div>
+</div>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="footer-logo-icon" style="background:transparent;border:none;box-shadow:none;padding:0;"><img src="data:image/png;base64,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" alt="SC Tradgraph Logo" style="width:42px;height:42px;object-fit:contain;filter:brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(5deg);"></div>
+        <div>
+          <div class="footer-brand-name">SC TRADGRAPH CREATIONS</div>
+          <div class="footer-brand-slogan">Snap · Gain · Repeat</div>
+        </div>
+      </div>
+      <p>Chennai's premier creative and financial education brand — where visual storytelling meets market mastery. 4 years of trusted excellence.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://wa.me/919600141689" class="social-link" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="mailto:sctradgraphcreations@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#trading">Trading</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Creative</h4>
+      <ul class="footer-links">
+        <li><a href="#">Photography</a></li>
+        <li><a href="#">Videography</a></li>
+        <li><a href="#">Video Editing</a></li>
+        <li><a href="#">Color Grading</a></li>
+        <li><a href="#">Event Planning</a></li>
+        <li><a href="#">Photo Frames</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Trading</h4>
+      <ul class="footer-links">
+        <li><a href="#">Beginner Course</a></li>
+        <li><a href="#">Advanced Course</a></li>
+        <li><a href="#">Technical Analysis</a></li>
+        <li><a href="#">Risk Management</a></li>
+        <li><a href="#">Mentorship</a></li>
+        <li><a href="#">Consulting</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2024–2025 <span>SC Tradgraph Creations</span>. All rights reserved. | Chennai, India</p>
+    <p class="footer-copy">Crafted with <span style="color:#e74c3c">♥</span> in Chennai</p>
+  </div>
+</footer>
+
+<!-- ─── WHATSAPP FLOAT ─── -->
+<div class="whatsapp-float">
+  <span class="whatsapp-label">Chat with us!</span>
+  <a href="https://wa.me/919600141689?text=Hi%20SC%20Tradgraph%20Creations%2C%20I%20need%20more%20info!"
+     class="whatsapp-btn"
+     target="_blank"
+     title="WhatsApp Us">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- ─── SCRIPTS ─── -->
+<script>
+// Navbar scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 60) navbar.classList.add('scrolled');
+  else navbar.classList.remove('scrolled');
+});
+
+// Hamburger
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  mobileMenu.classList.toggle('open');
+});
+function closeMobile() {
+  mobileMenu.classList.remove('open');
+}
+
+// Reveal on scroll
+const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+reveals.forEach(el => observer.observe(el));
+
+// Portfolio filter
+function filterPortfolio(btn, cat) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.portfolio-item').forEach(item => {
+    if (cat === 'all' || item.dataset.cat === cat) {
+      item.style.display = 'block';
+      item.style.opacity = '0';
+      setTimeout(() => { item.style.opacity = '1'; item.style.transition = 'opacity 0.4s'; }, 10);
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+
+// Form submit
+function submitForm(btn) {
+  btn.textContent = '✓ Message Sent! We\'ll be in touch shortly.';
+  btn.style.background = 'linear-gradient(135deg, #2ecc71, #27ae60)';
+  btn.style.color = '#fff';
+  setTimeout(() => {
+    btn.innerHTML = '<i class="fas fa-paper-plane" style="margin-right:8px"></i>Send Message';
+    btn.style.background = '';
+    btn.style.color = '';
+  }, 4000);
+}
+
+// Smooth active nav link highlight
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  let curr = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 100) curr = s.id;
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.style.color = a.getAttribute('href') === '#' + curr
+      ? 'var(--saffron)' : '';
+  });
+});
+
+// stats removed
+</script>
+
+</body>
+</html>
